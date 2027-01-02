@@ -1,0 +1,10 @@
+function App() {
+    function handleClick() {
+        alert("Welcome to Transflower!");
+    }
+    return (
+        <button onClick={handleClick}>Click Me</button>
+    );
+}
+
+export default App;
